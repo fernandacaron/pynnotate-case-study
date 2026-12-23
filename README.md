@@ -131,7 +131,7 @@ The number of threads affects runtime, not results.
 
 ## Data
 
-The pynnotate outputs, intermediate gene sets, supermatrix, partition files and IQ-TREE results used in the article are attached to the archived release of this repository on Zenodo: [DOI to be added].
+The pynnotate outputs, intermediate gene sets, supermatrix, partition files and IQ-TREE results used in the article are attached to the archived release of this repository on Zenodo: https://doi.org/10.5281/zenodo.25574345.
 
 ## Citation
 
