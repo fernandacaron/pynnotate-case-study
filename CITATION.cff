@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the article and this repository."
+title: "pynnotate case study: amphibian mitogenomes"
+abstract: "Scripts, reference data and commands used to build the amphibian mitogenomic case study of the pynnotate article, from pynnotate outputs to a concatenated supermatrix, partition files and a maximum-likelihood phylogeny."
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/fernandacaron/pynnotate-case-study"
+keywords:
+  - pynnotate
+  - GenBank
+  - mitogenomes
+  - Amphibia
+  - phylogenetics
+authors:
+  - family-names: Magalhães
+    given-names: Felipe de Medeiros
+  - family-names: Caron
+    given-names: Fernanda de Souza
+    orcid: "https://orcid.org/0000-0002-1884-6157"
+  - family-names: Salles
+    given-names: Matheus M. A.
+  - family-names: Nunes
+    given-names: Bernardo
+  - family-names: Domingos
+    given-names: Fabricius M. C. B.
+references:
+  - type: software
+    title: "pynnotate"
+    version: 1.1.0
+    doi: 10.5281/zenodo.25507255
+    authors:
+      - family-names: Caron
+        given-names: Fernanda de Souza
