@@ -1,5 +1,7 @@
 # pynnotate case study: amphibian mitogenomes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25574345.svg)](https://doi.org/10.5281/zenodo.25574345)
+
 Scripts, reference data and commands used in the amphibian case study of:
 
 > Caron, F. S.\*, Magalhães, F. M.\*, Salles, M. M. A., Nunes, B., & Domingos, F. M. C. B. (2027). pynnotate: a flexible tool for retrieving and processing GenBank data in molecular evolution research and education. *Manuscript in review.*
@@ -131,11 +133,11 @@ The number of threads affects runtime, not results.
 
 ## Data
 
-The pynnotate outputs, intermediate gene sets, supermatrix, partition files and IQ-TREE results used in the article are attached to the archived release of this repository on Zenodo: https://doi.org/10.5281/zenodo.25574345.
+The pynnotate outputs, intermediate gene sets, alignments, supermatrix, partition files and IQ-TREE results used in the article are archived in Zenodo: [10.5281/zenodo.25577167](https://doi.org/10.5281/zenodo.25577167).
 
 ## Citation
 
-If you use these scripts, please cite the article above and this repository (see `CITATION.cff`).
+If you use these scripts, please cite the article above and this repository, archived in Zenodo: [10.5281/zenodo.25574345](https://doi.org/10.5281/zenodo.25574345) (see also `CITATION.cff`).
 
 ## License
 
